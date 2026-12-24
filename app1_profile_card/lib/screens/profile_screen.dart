@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../widgets/profile_header.dart';
+import '../widgets/contact_section.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({
@@ -20,7 +22,22 @@ class ProfileScreen extends StatelessWidget {
           Switch(value: isDark, onChanged: onThemeChanged),
         ],
       ),
-      body: const Center(child: Text('Profile card goes here')),
+      body: SafeArea(
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 480),
+              child: const Column(
+                children: [
+                  ProfileHeader(),
+                  ContactSection(),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
