@@ -13,7 +13,7 @@ A responsive student profile card with contact details and a light/dark mode swi
 
 | Light mode | Dark mode |
 |---|---|
-| ![Light mode](app1_profile_card/screenshots/light.png) | ![Dark mode](app1_profile_card/screenshots/dark.png) |
+| ![Light mode](app1_profile_card/screenshots/student_id%20light.png) | ![Dark mode](app1_profile_card/screenshots/student_id%20dark.png) |
 
 ## App 2: Smart Unit & CGPA Calculator
 
